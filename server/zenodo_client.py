@@ -17,7 +17,7 @@ from typing import Any
 KEYCHAIN_SERVICE = "zenodo-token"
 PRODUCTION_URL = "https://zenodo.org"
 SANDBOX_URL = "https://sandbox.zenodo.org"
-USER_AGENT = "zenodo-mcp/0.1 (+https://github.com/mihirkavi/zenodo-mcp)"
+USER_AGENT = "zenodo-mcp/0.1 (+https://github.com/mihirkavi/ZenodoMCP)"
 TIMEOUT = 60
 
 

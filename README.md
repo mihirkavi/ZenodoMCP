@@ -31,7 +31,7 @@ Requirements: macOS (the token is stored in the Keychain) or any OS with `ZENODO
 1. Create a token at <https://zenodo.org/account/settings/applications/tokens/new/> with the scopes **deposit:write** and **deposit:actions**.
 2. Store it:
    ```sh
-   git clone https://github.com/mihirkavi/zenodo-mcp && cd zenodo-mcp
+   git clone https://github.com/mihirkavi/ZenodoMCP && cd ZenodoMCP
    scripts/zenodo-setup-token          # hidden prompt, saves to the macOS Keychain, verifies the token
    scripts/zenodo-setup-token --status # check it later
    ```

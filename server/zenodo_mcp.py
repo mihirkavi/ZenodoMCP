@@ -64,7 +64,7 @@ def zenodo_status() -> dict:
     st = zc.token_status()
     out: dict[str, Any] = {"instance": zc.base_url(), "sandbox": zc.is_sandbox(), "token": st}
     if not st["stored"]:
-        out["fix"] = ("Run `~/Projects/zenodo-mcp/scripts/zenodo-setup-token` in a terminal (hidden prompt, "
+        out["fix"] = ("Run `~/Projects/Zenodo MCP/scripts/zenodo-setup-token` in a terminal (hidden prompt, "
                       "macOS Keychain). Create the token at https://zenodo.org/account/settings/applications/ "
                       "with scopes deposit:write and deposit:actions.")
         return out
